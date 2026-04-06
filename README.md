@@ -8,7 +8,7 @@ It uses two model one is segmentation model  and other is object detetcion model
 ## 🌐 Live Demo (Streamlit Deployment)
 
 👉 **Streamlit App Link:**  
-🔗 https://railwayobstacledetection.streamlit.app/
+https://railwayobstacledetection21.streamlit.app
 
 ---
 
